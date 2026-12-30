@@ -20,11 +20,16 @@ Ein einfaches **Zeitfenster-Buchungssystem für den Wareneingang**: Speditionen 
 
 - **Termine online buchen:** Speditionen wählen Datum und freies Zeitfenster selbst, volle Zeitfenster sind gesperrt
 - **Einstellbare Zeitfenster:** 15 bis 120 Minuten, mit begrenzter Zahl der Anlieferungen je Zeitfenster
-- **Tagesplan für das Lager:** Status (angekommen, entladen, nicht erschienen), Tor-Zuweisung und Druckansicht
+- **Dauer nach Ladung:** große Ladungen belegen auf Wunsch automatisch mehrere Zeitfenster hintereinander
+- **Tagesplan für das Lager:** Status (angekommen, entladen, nicht erschienen), Tor-Zuweisung mit Warnung bei doppelter Belegung und Druckansicht
 - **E-Mails:** automatische Bestätigung mit Kalendereintrag (.ics)
 - **Bestellabgleich:** Bestellliste als CSV-Datei einlesen und Bestellnummern prüfen
 - **Rollen:** Kunde, Lager, Schichtleiter und Administrator
 - **Kundenfirmen:** Disponenten derselben Spedition sehen gegenseitig ihre Termine
+- **Änderungsprotokoll:** wer hat wann was geändert, auch bei stornierten und gelöschten Terminen
+- **Mehrere Standorte:** jedes Lager mit eigenen Zeiten, Toren und Schließtagen
+- **Zweiter Faktor:** Anmeldung zusätzlich mit einem Code aus einer Authenticator-App
+- **Schnittstelle:** Bestellungen schicken sowie Termine und Stornos abholen (JSON über HTTPS)
 - **Feiertage und Schließtage:** gesetzliche Feiertage je Bundesland und eigene Schließtage
 - **Drei Sprachen:** Deutsch, Englisch und Polnisch (Admin-Bereich auf Deutsch)
 
@@ -61,6 +66,6 @@ Fragen, Wünsche oder Rückmeldungen gern an [info@phalax.de](mailto:info@phalax
 
 ## English summary
 
-**Zeitfenster-Buchung** is a free dock appointment scheduling system for inbound deliveries. Carriers book their unloading slot online, and the warehouse can plan staff and workflows ahead. It runs on your own web space with PHP 8.0+ and MySQL, MariaDB or SQLite. Carriers can use it in English, German and Polish; the admin area is in German.
+**Zeitfenster-Buchung** is a free dock appointment scheduling system for inbound deliveries. Carriers book their unloading slot online, and the warehouse can plan staff and workflows ahead. It runs on your own web space with PHP 8.0+ and MySQL, MariaDB or SQLite. It includes a change log, multiple locations, two-factor login and a JSON API. Carriers can use it in English, German and Polish; the admin area is in German.
 
 The source code is not part of this repository. The software is free to use, including commercially, but it is not open source. [Try the demo](https://phalax.de/zeitfensterprojekt/) or [download it](https://phalax.de/download.php).
